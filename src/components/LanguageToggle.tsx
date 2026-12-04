@@ -18,7 +18,7 @@ export function LanguageToggle() {
           type="button"
           lang={code === 'pt' ? 'pt-BR' : 'en'}
           aria-pressed={lang === code}
-          aria-label={names[code]}
+          aria-label={`${labels[code]} — ${names[code]}`}
           onClick={() => setLang(code)}
           className={`min-h-9 min-w-10 rounded-full px-2.5 transition-colors ${
             lang === code

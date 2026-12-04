@@ -47,7 +47,7 @@ export function Header() {
         <a
           href="#top"
           className="text-lg font-bold tracking-tight text-zinc-900 dark:text-zinc-50"
-          aria-label="Fábio Cypriano"
+          aria-label="FC — Fábio Cypriano"
         >
           FC<span className="text-accent-700 dark:text-accent-400">.</span>
         </a>
