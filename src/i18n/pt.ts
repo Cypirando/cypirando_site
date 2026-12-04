@@ -128,8 +128,7 @@ export const pt: Dictionary = {
   },
   contact: {
     heading: 'Contato',
-    intro:
-      'Tem um projeto ou uma vaga em mente? Me mande uma mensagem — costumo responder em até um dia.',
+    intro: 'Tem um projeto ou uma vaga em mente? Me mande uma mensagem.',
     email: 'E-mail',
     form: {
       heading: 'Enviar mensagem',

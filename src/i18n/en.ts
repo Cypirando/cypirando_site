@@ -128,7 +128,7 @@ export const en: Dictionary = {
   },
   contact: {
     heading: 'Contact',
-    intro: 'Have a project or a role in mind? Send me a message — I usually reply within a day.',
+    intro: 'Have a project or a role in mind? Send me a message.',
     email: 'Email',
     form: {
       heading: 'Send a message',
