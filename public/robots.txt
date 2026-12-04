@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cypirando.com.br/sitemap.xml
+Sitemap: https://cypirando.vercel.app/sitemap.xml

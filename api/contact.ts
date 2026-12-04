@@ -7,7 +7,7 @@
  *   CONTACT_TO_EMAIL    optional, defaults to the address below
  *   CONTACT_FROM_EMAIL  optional, defaults to Resend's test sender. That sender can only
  *                       deliver to the email of your Resend account; verify your own
- *                       domain in Resend to send from e.g. "Portfolio <contato@cypirando.com.br>".
+ *                       domain in Resend to send from e.g. "Portfolio <contato@your-domain.com>".
  */
 
 const DEFAULT_TO = 'fabiocypriano@gmail.com'

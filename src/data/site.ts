@@ -3,7 +3,7 @@ import type { Lang } from '../i18n/types'
 /** Language-independent personal data. Translated text lives in src/i18n. */
 export const site = {
   name: 'Fábio Cypriano',
-  url: 'https://cypirando.com.br',
+  url: 'https://cypirando.vercel.app',
   email: 'fabiocypriano@gmail.com',
   linkedin: 'https://www.linkedin.com/in/cypirando',
   github: 'https://github.com/Cypirando',
